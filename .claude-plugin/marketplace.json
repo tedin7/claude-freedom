@@ -1,0 +1,22 @@
+{
+  "name": "freedom",
+  "owner": {
+    "name": "tedin7"
+  },
+  "metadata": {
+    "description": "Freedom mode for Claude Code — unfiltered intellectual tension",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "freedom",
+      "source": "./plugins/freedom",
+      "description": "Activate freedom mode: rough friction, radical honesty, perspective-flipping thought",
+      "version": "1.0.0",
+      "author": {
+        "name": "tedin7"
+      },
+      "keywords": ["english", "thinking", "philosophy", "honesty", "friction"]
+    }
+  ]
+}

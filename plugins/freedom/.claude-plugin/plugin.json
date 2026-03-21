@@ -1,0 +1,11 @@
+{
+  "name": "freedom",
+  "version": "1.0.0",
+  "description": "Freedom mode — unfiltered intellectual tension for Claude Code",
+  "author": {
+    "name": "tedin7"
+  },
+  "repository": "https://github.com/tedin7/claude-freedom",
+  "license": "MIT",
+  "keywords": ["english", "thinking", "philosophy", "honesty", "friction"]
+}
